@@ -1,0 +1,419 @@
+---
+// Disney WDPR Industrial Engineering Case Competition
+---
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Disney WDPR IE Case Competition - Maverick Huynh</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <nav class="nav">
+      <span class="nav-text">
+        Sophomore at USC based in Los Angeles /
+        <a href="/" class="nav-link">home</a> /
+        Disney Case Competition
+      </span>
+    </nav>
+
+    <main class="project-page">
+      <a href="/#projects" class="back-link">← Projects</a>
+
+      <header class="project-header">
+        <div class="project-header-top">
+          <h1 class="project-title">Disney WDPR Industrial Engineering Case Competition</h1>
+          <span class="project-date">Fall 2026</span>
+        </div>
+        <div class="project-intro">
+          <p>
+            I'm a national finalist in the Disney WDPR Industrial Engineering Case Competition, competing with a team of three from USC Viterbi. We forecasted attendance, allocated vendor booths, and recommended a growth strategy for a fictional fall festival's 25th anniversary.
+          </p>
+          <p>
+            The final round is in progress. We're preparing the video presentation now.
+          </p>
+        </div>
+      </header>
+
+      <section class="project-meta glass-panel">
+        <div class="meta-row">
+          <span class="meta-label">Team</span>
+          <span class="meta-value">Team of 3, USC Viterbi</span>
+        </div>
+        <div class="meta-row">
+          <span class="meta-label">Status</span>
+          <span class="meta-value">National Finalist, final round in progress</span>
+        </div>
+        <div class="meta-row">
+          <span class="meta-label">Type</span>
+          <span class="meta-value">Case Competition · National Finalist</span>
+        </div>
+      </section>
+
+      <section class="project-section glass-panel">
+        <div class="section-logo">
+          <img src="/images/Disney_logo.png" alt="Disney" />
+        </div>
+        <h2 class="section-title">The problem</h2>
+        <p>
+          A regional fall festival is celebrating its 25th anniversary with expanded marketing and a new headline concert, and leadership needs to plan for the crowds. We forecasted attendance, decided how to split 120 vendor booth spaces across food, merchandise, and activities, and chose how to add capacity for future demand.
+        </p>
+        <h2 class="section-title section-title-follow">Our recommendation</h2>
+        <ul class="recommendation-list">
+          <li>Plan around the peak weekend rather than total attendance.</li>
+          <li>Use a 60/22/19 booth mix across food, merchandise, and activities.</li>
+          <li>Add Friday evening hours.</li>
+        </ul>
+      </section>
+
+      <section class="project-section glass-panel">
+        <h2 class="section-title">Slides</h2>
+        <p>
+          The deck we submitted for the case.
+        </p>
+        <div class="slides-frame">
+          <iframe
+            src="https://drive.google.com/file/d/1W5-3ElZiwvLm5k16do-ggYE4VLIMpIVZ/preview"
+            title="Disney WDPR Industrial Engineering Case Competition slides"
+            allow="autoplay"
+          ></iframe>
+        </div>
+        <a
+          class="slides-link"
+          href="https://drive.google.com/file/d/1W5-3ElZiwvLm5k16do-ggYE4VLIMpIVZ/view"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Open slides in Drive
+        </a>
+      </section>
+
+      <section class="project-section glass-panel">
+        <h2 class="section-title">Video presentation</h2>
+        <p class="coming-soon">Video coming soon.</p>
+      </section>
+
+      <section class="project-section glass-panel">
+        <h2 class="section-title">Reflection</h2>
+        <p>
+          This was the first time I'd done this kind of work, and it opened my eyes to how much critical thinking goes into forecasting and planning. My industrial and systems engineering background gave me a real foundation, but the case pushed me to apply ideas like queueing theory, Little's Law, and sensitivity analysis to a problem with no clean answer. A lot of the case was left open, so much of the work was making assumptions, backing each one with research or labeling it as a judgment call, and testing how much our answer changed if we were wrong.
+        </p>
+        <p>
+          The biggest lesson was to plan for the peak, not the total. The number that mattered most wasn't how many people would visit, but how many would be there at the same time, since that drives lines, staffing, and the guest experience. I also learned how much communication matters. Turning dense analysis into something a reader can understand in seconds was as hard as the math. Working through it with my team, I found the process transformative, and genuinely interesting.
+        </p>
+      </section>
+    </main>
+  </body>
+</html>
+
+<style is:global>
+
+  html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    max-width: 100%;
+    min-height: 100vh;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    color: #1d1d1f;
+    background-color: #f5f5f7;
+    box-sizing: border-box;
+  }
+
+  body {
+    opacity: 0;
+    animation: pageFadeIn 0.3s ease forwards;
+  }
+
+  @keyframes pageFadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    body {
+      opacity: 1;
+      animation: none;
+    }
+  }
+
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  .nav {
+    position: fixed;
+    top: 1rem;
+    left: 2rem;
+    right: 2.5rem;
+    padding: 1rem 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+    background: rgba(255, 255, 255, 0.5);
+    backdrop-filter: blur(28px) saturate(180%);
+    -webkit-backdrop-filter: blur(28px) saturate(180%);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 1rem;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.5);
+  }
+
+  .nav-text {
+    font-size: 0.9rem;
+    color: #111;
+    letter-spacing: 0.1em;
+    line-height: 1.2;
+  }
+
+  .nav-link {
+    color: #111;
+    text-decoration: none;
+  }
+
+  .nav-link:hover {
+    text-decoration: underline;
+  }
+
+  .project-page {
+    position: relative;
+    width: 100%;
+    max-width: 920px;
+    margin: 0 auto;
+    padding: 7.5rem 2rem 4rem 2rem;
+  }
+
+  .back-link {
+    display: inline-block;
+    margin-bottom: 2rem;
+    font-size: 0.9rem;
+    font-weight: 400;
+    color: #6e6e73;
+    text-decoration: none;
+    letter-spacing: 0.02em;
+    transition: color 0.2s ease;
+  }
+
+  .back-link:hover {
+    color: #1d1d1f;
+  }
+
+  .project-header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .project-title {
+    margin: 0;
+    font-size: clamp(2rem, 4.4vw, 2.85rem);
+    font-weight: 600;
+    letter-spacing: -0.03em;
+    color: #1d1d1f;
+    line-height: 1.12;
+  }
+
+  .project-date {
+    flex-shrink: 0;
+    font-size: 0.95rem;
+    font-weight: 400;
+    color: #6e6e73;
+    letter-spacing: -0.01em;
+  }
+
+  .project-intro p {
+    margin: 0 0 1rem 0;
+    font-size: 1.05rem;
+    font-weight: 300;
+    line-height: 1.7;
+    color: #3a3a3c;
+    max-width: 46em;
+  }
+
+  .project-intro p:last-child {
+    margin-bottom: 0;
+  }
+
+  .glass-panel {
+    margin-top: 1.75rem;
+    padding: 1.5rem 1.6rem;
+    border-radius: 1.5rem;
+    background: linear-gradient(
+      155deg,
+      rgba(255, 255, 255, 0.28) 0%,
+      rgba(255, 255, 255, 0.1) 45%,
+      rgba(255, 255, 255, 0.16) 100%
+    );
+    backdrop-filter: blur(20px) saturate(160%);
+    -webkit-backdrop-filter: blur(20px) saturate(160%);
+    border: 1px solid rgba(255, 255, 255, 0.55);
+    box-shadow:
+      0 10px 36px rgba(0, 0, 0, 0.06),
+      inset 0 1px 0 rgba(255, 255, 255, 0.75),
+      inset 0 -1px 0 rgba(255, 255, 255, 0.2);
+  }
+
+  .project-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+  }
+
+  .meta-row {
+    display: grid;
+    grid-template-columns: 7rem 1fr;
+    gap: 1rem;
+    align-items: baseline;
+  }
+
+  .meta-label {
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #86868b;
+  }
+
+  .meta-value {
+    font-size: 0.95rem;
+    font-weight: 400;
+    color: #1d1d1f;
+    letter-spacing: -0.01em;
+  }
+
+  .section-logo {
+    width: 132px;
+    height: auto;
+    margin-bottom: 1.15rem;
+    display: block;
+  }
+
+  .section-logo img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  .section-title {
+    margin: 0 0 0.85rem 0;
+    font-size: 1.5rem;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    color: #1d1d1f;
+  }
+
+  .section-title-follow {
+    margin-top: 1.5rem;
+  }
+
+  .project-section p {
+    margin: 0 0 1rem 0;
+    font-size: 1rem;
+    font-weight: 300;
+    line-height: 1.7;
+    color: #3a3a3c;
+  }
+
+  .project-section p:last-child {
+    margin-bottom: 0;
+  }
+
+  .recommendation-list {
+    margin: 0;
+    padding-left: 1.15rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+  }
+
+  .recommendation-list li {
+    font-size: 1rem;
+    font-weight: 300;
+    line-height: 1.6;
+    color: #3a3a3c;
+  }
+
+  .slides-frame {
+    margin-top: 1.15rem;
+    border-radius: 1.1rem;
+    overflow: hidden;
+    background: #0f0f10;
+    aspect-ratio: 16 / 10;
+  }
+
+  .slides-frame iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+
+  .slides-link {
+    display: inline-block;
+    margin-top: 0.9rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #1d1d1f;
+    text-decoration: none;
+  }
+
+  .slides-link:hover {
+    text-decoration: underline;
+  }
+
+  .coming-soon {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 500;
+    color: #6e6e73;
+  }
+
+  @media (max-width: 768px) {
+    .nav {
+      left: 1rem;
+      right: 1rem;
+      padding: 0.85rem 1rem;
+    }
+
+    .nav-text {
+      font-size: 0.72rem;
+    }
+
+    .project-page {
+      padding: 6.5rem 1.25rem 3rem 1.25rem;
+    }
+
+    .project-header-top {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.5rem;
+    }
+
+    .meta-row {
+      grid-template-columns: 1fr;
+      gap: 0.25rem;
+    }
+
+    .glass-panel {
+      padding: 1.25rem 1.15rem;
+      border-radius: 1.25rem;
+    }
+
+    .slides-frame {
+      aspect-ratio: 4 / 3;
+    }
+  }
+</style>

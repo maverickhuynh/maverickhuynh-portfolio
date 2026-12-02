@@ -149,9 +149,26 @@ import Scene from '../components/Scene.svelte';
           </p>
 
           <div class="projects-list">
+          <a href="/projects/disney-case-competition" class="project-card" data-astro-prefetch>
+            <div class="project-card-media project-card-media--disney">
+              <span class="project-card-logo">
+                <img src="/images/Disney_logo.png" alt="" />
+              </span>
+            </div>
+            <div class="project-card-caption">
+              <h3 class="project-card-title">Disney WDPR IE Case Competition</h3>
+              <p class="project-card-description">Forecasted attendance, allocated vendor booths, and recommended a growth strategy for a fictional fall festival's 25th anniversary.</p>
+              <div class="project-card-meta">
+                <span class="project-card-tag">Case Competition &middot; National Finalist</span>
+                <span class="project-card-cta">View <span aria-hidden="true">→</span></span>
+              </div>
+            </div>
+          </a>
           <a href="/projects/bank-of-america" class="project-card" data-astro-prefetch>
-            <div class="project-card-image">
-              <img src="/images/BAC-e7995069.png" alt="Bank of America" />
+            <div class="project-card-media project-card-media--bofa">
+              <span class="project-card-logo">
+                <img src="/images/BAC-e7995069.png" alt="" />
+              </span>
             </div>
             <div class="project-card-caption">
               <h3 class="project-card-title">Bank of America</h3>
@@ -163,8 +180,10 @@ import Scene from '../components/Scene.svelte';
             </div>
           </a>
           <a href="/projects/nosoleslost" class="project-card" data-astro-prefetch>
-            <div class="project-card-image">
-              <img src="/images/Screenshot%202025-12-07%20191900-Picsart-BackgroundRemover.png" alt="NoSolesLost" />
+            <div class="project-card-media project-card-media--nosoleslost">
+              <span class="project-card-logo">
+                <img src="/images/Screenshot%202025-12-07%20191900-Picsart-BackgroundRemover.png" alt="" />
+              </span>
             </div>
             <div class="project-card-caption">
               <h3 class="project-card-title">NoSolesLost</h3>
@@ -176,8 +195,10 @@ import Scene from '../components/Scene.svelte';
             </div>
           </a>
           <a href="/projects/lspace" class="project-card" data-astro-prefetch>
-            <div class="project-card-image">
-              <img src="/images/lspace_logo_blk-02.png" alt="L'SPACE" />
+            <div class="project-card-media project-card-media--lspace">
+              <span class="project-card-logo">
+                <img src="/images/lspace_logo_blk-02.png" alt="" />
+              </span>
             </div>
             <div class="project-card-caption">
               <h3 class="project-card-title">L'SPACE</h3>
@@ -189,8 +210,10 @@ import Scene from '../components/Scene.svelte';
             </div>
           </a>
           <a href="/projects/cafe-dulce" class="project-card" data-astro-prefetch>
-            <div class="project-card-image">
-              <img src="/images/images-Picsart-BackgroundRemover.png" alt="Café Dulce: Systems Redesign" />
+            <div class="project-card-media project-card-media--cafe">
+              <span class="project-card-logo">
+                <img src="/images/images-Picsart-BackgroundRemover.png" alt="" />
+              </span>
             </div>
             <div class="project-card-caption">
               <h3 class="project-card-title">Café Dulce: Systems Redesign</h3>
@@ -202,8 +225,10 @@ import Scene from '../components/Scene.svelte';
             </div>
           </a>
           <a href="/projects/amiya-health" class="project-card" data-astro-prefetch>
-            <div class="project-card-image">
-              <img src="/images/A16z-Emblem.png" alt="Amiya Health" />
+            <div class="project-card-media project-card-media--amiya">
+              <span class="project-card-logo">
+                <img src="/images/A16z-Emblem.png" alt="" />
+              </span>
             </div>
             <div class="project-card-caption">
               <h3 class="project-card-title">Amiya Health</h3>
@@ -215,8 +240,10 @@ import Scene from '../components/Scene.svelte';
             </div>
           </a>
           <a href="/projects/blueprint" class="project-card" data-astro-prefetch>
-            <div class="project-card-image project-card-image--compact">
-              <img src="/images/blueprint.png" alt="Blueprint" />
+            <div class="project-card-media project-card-media--blueprint">
+              <span class="project-card-logo">
+                <img src="/images/blueprint.png" alt="" />
+              </span>
             </div>
             <div class="project-card-caption">
               <h3 class="project-card-title">Blueprint</h3>
@@ -228,8 +255,10 @@ import Scene from '../components/Scene.svelte';
             </div>
           </a>
           <a href="/projects/bluescope" class="project-card" data-astro-prefetch>
-            <div class="project-card-image">
-              <img src="/images/ThetaTau.png" alt="BlueScope" />
+            <div class="project-card-media project-card-media--bluescope">
+              <span class="project-card-logo">
+                <img src="/images/ThetaTau.png" alt="" />
+              </span>
             </div>
             <div class="project-card-caption">
               <h3 class="project-card-title">BlueScope</h3>
@@ -393,7 +422,7 @@ import Scene from '../components/Scene.svelte';
                 
                 // Text cycling animation
                 const titleText = title.querySelector('.title-text');
-                const texts = ['industrial and systems engineer.', 'product developer.', 'designer.'];
+                const texts = ['industrial and systems engineer.', 'operations · supply chain · finance'];
                 let currentIndex = 0;
                 
                 // Set initial text
@@ -1074,53 +1103,19 @@ import Scene from '../components/Scene.svelte';
     width: 100%;
     max-width: none;
     min-height: 100%;
-    border-radius: 1.75rem;
+    border-radius: 1.5rem;
     overflow: hidden;
     text-decoration: none;
-    background: linear-gradient(
-      155deg,
-      rgba(255, 255, 255, 0.28) 0%,
-      rgba(255, 255, 255, 0.1) 45%,
-      rgba(255, 255, 255, 0.16) 100%
-    );
-    backdrop-filter: blur(40px) saturate(200%);
-    -webkit-backdrop-filter: blur(40px) saturate(200%);
-    border: 1px solid rgba(255, 255, 255, 0.55);
-    box-shadow:
-      0 10px 36px rgba(0, 0, 0, 0.06),
-      inset 0 1px 0 rgba(255, 255, 255, 0.75),
-      inset 0 -1px 0 rgba(255, 255, 255, 0.2),
-      inset 1px 0 20px rgba(180, 210, 255, 0.12),
-      inset -1px 0 20px rgba(230, 190, 255, 0.1);
+    background: rgba(255, 255, 255, 0.72);
+    border: 1px solid rgba(255, 255, 255, 0.65);
+    box-shadow: 0 10px 32px rgba(0, 0, 0, 0.06);
     transform: translateY(0);
-    transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
-  }
-
-  .project-card::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    border-radius: inherit;
-    pointer-events: none;
-    background: linear-gradient(
-      125deg,
-      rgba(255, 255, 255, 0.35) 0%,
-      transparent 35%,
-      transparent 65%,
-      rgba(200, 220, 255, 0.12) 100%
-    );
-    z-index: 0;
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
   }
 
   .project-card:hover {
     transform: translateY(-4px);
-    border-color: rgba(255, 255, 255, 0.7);
-    box-shadow:
-      0 18px 44px rgba(0, 0, 0, 0.09),
-      inset 0 1px 0 rgba(255, 255, 255, 0.85),
-      inset 0 -1px 0 rgba(255, 255, 255, 0.25),
-      inset 1px 0 24px rgba(180, 210, 255, 0.16),
-      inset -1px 0 24px rgba(230, 190, 255, 0.14);
+    box-shadow: 0 18px 44px rgba(0, 0, 0, 0.1);
   }
 
   .project-card:hover .project-card-cta {
@@ -1128,72 +1123,98 @@ import Scene from '../components/Scene.svelte';
     transform: translateX(0);
   }
 
-  .project-card:hover .project-card-image img {
-    transform: scale(1.03);
-  }
-
-  .project-card-image,
-  .project-card-caption {
+  .project-card-media {
     position: relative;
-    z-index: 1;
-  }
-
-  .project-card-image {
-    width: 100%;
-    aspect-ratio: 16 / 10;
-    min-height: 0;
     display: flex;
     align-items: center;
     justify-content: center;
-    background: transparent;
-    padding: 1.35rem 1.5rem 0.75rem 1.5rem;
-    box-sizing: border-box;
+    width: 100%;
+    aspect-ratio: 16 / 10;
     overflow: hidden;
   }
 
-  .project-card-image::before {
-    content: '';
-    position: absolute;
-    width: min(48%, 160px);
-    aspect-ratio: 1;
-    border-radius: 28%;
-    background: rgba(255, 255, 255, 0.38);
-    border: 1px solid rgba(255, 255, 255, 0.55);
-    box-shadow:
-      inset 0 1px 0 rgba(255, 255, 255, 0.7),
-      0 8px 24px rgba(0, 0, 0, 0.04);
-    z-index: 0;
+  .project-card-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 62%;
+    background: transparent;
+    transition: transform 0.45s ease;
   }
 
-  .project-card-image img {
-    position: relative;
-    z-index: 1;
-    max-width: min(34%, 112px);
-    max-height: min(34%, 112px);
+  .project-card:hover .project-card-logo {
+    transform: scale(1.04);
+  }
+
+  .project-card-logo img {
+    display: block;
     width: auto;
     height: auto;
+    max-width: 168px;
+    max-height: 96px;
     object-fit: contain;
-    display: block;
-    transition: transform 0.35s ease;
   }
 
-  .project-card-image--compact img {
-    max-width: min(28%, 92px);
-    max-height: min(28%, 92px);
+  .project-card-media--disney {
+    background:
+      radial-gradient(circle at 70% 20%, rgba(255, 255, 255, 0.08), transparent 42%),
+      linear-gradient(145deg, #05070d 0%, #0c1b4d 58%, #16357a 100%);
+  }
+
+  .project-card-media--bofa {
+    background:
+      radial-gradient(circle at 85% 15%, rgba(255, 255, 255, 0.14), transparent 40%),
+      linear-gradient(145deg, #0a1a3a 0%, #13305e 55%, #1d4a8a 100%);
+  }
+
+  .project-card-media--nosoleslost {
+    background:
+      radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.35), transparent 45%),
+      linear-gradient(145deg, #bfeee6 0%, #f3c4e8 50%, #c9b8f0 100%);
+  }
+
+  .project-card-media--lspace {
+    background:
+      radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.18), transparent 45%),
+      linear-gradient(145deg, #0b1220 0%, #1a2740 55%, #2c3f5e 100%);
+  }
+
+  .project-card-media--cafe {
+    background:
+      radial-gradient(circle at 75% 20%, rgba(255, 220, 150, 0.18), transparent 45%),
+      linear-gradient(145deg, #1c1c1e 0%, #3a3228 55%, #8a6a2e 100%);
+  }
+
+  .project-card-media--amiya {
+    background:
+      radial-gradient(circle at 80% 15%, rgba(255, 255, 255, 0.35), transparent 40%),
+      linear-gradient(145deg, #dce8e4 0%, #b7cfc8 50%, #8fb3ad 100%);
+  }
+
+  .project-card-media--blueprint {
+    background:
+      radial-gradient(circle at 25% 25%, rgba(255, 255, 255, 0.5), transparent 45%),
+      linear-gradient(145deg, #e6f0ff 0%, #bcd6f5 55%, #9cc3ee 100%);
+  }
+
+  .project-card-media--bluescope {
+    background:
+      radial-gradient(circle at 30% 80%, rgba(255, 255, 255, 0.28), transparent 45%),
+      linear-gradient(145deg, #0d3b66 0%, #1a6fa8 50%, #4fa3d1 100%);
   }
 
   .project-card-caption {
     display: flex;
     flex-direction: column;
-    gap: 0.35rem;
+    gap: 0.4rem;
     margin-top: auto;
-    padding: 0.85rem 1.5rem 1.35rem 1.5rem;
+    padding: 1rem 1.15rem 1.2rem 1.15rem;
     background: transparent;
   }
 
   .project-card-title {
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-    font-size: 1.25rem;
+    font-size: 1.2rem;
     font-weight: 600;
     letter-spacing: -0.01em;
     color: #1d1d1f;
@@ -1202,17 +1223,16 @@ import Scene from '../components/Scene.svelte';
 
   .project-card-description {
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-    font-size: 0.92rem;
+    font-size: 0.9rem;
     font-weight: 400;
     letter-spacing: -0.01em;
     line-height: 1.45;
     color: #6e6e73;
     margin: 0;
     display: -webkit-box;
-    -webkit-line-clamp: 2;
+    -webkit-line-clamp: 3;
     -webkit-box-orient: vertical;
     overflow: hidden;
-    min-height: 2.9em;
   }
 
   .project-card-meta {
@@ -1220,12 +1240,12 @@ import Scene from '../components/Scene.svelte';
     align-items: center;
     justify-content: space-between;
     gap: 0.75rem;
-    margin-top: 0.45rem;
+    margin-top: 0.35rem;
   }
 
   .project-card-tag {
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-    font-size: 0.72rem;
+    font-size: 0.74rem;
     font-weight: 500;
     letter-spacing: 0.02em;
     color: #86868b;
@@ -1253,31 +1273,16 @@ import Scene from '../components/Scene.svelte';
       max-width: 100%;
     }
 
-    .project-card-image {
+    .project-card-media {
       aspect-ratio: 16 / 9;
-      padding: 1.25rem 1.15rem 0.65rem 1.15rem;
-    }
-
-    .project-card-image::before {
-      width: min(44%, 140px);
-    }
-
-    .project-card-image img {
-      max-width: min(32%, 98px);
-      max-height: min(32%, 98px);
-    }
-
-    .project-card-image--compact img {
-      max-width: min(26%, 82px);
-      max-height: min(26%, 82px);
     }
 
     .project-card-caption {
-      padding: 0.75rem 1.25rem 1.25rem 1.25rem;
+      padding: 0.9rem 1.1rem 1.15rem 1.1rem;
     }
 
     .project-card-title {
-      font-size: 1.2rem;
+      font-size: 1.15rem;
     }
 
     .project-card-cta {
@@ -1788,12 +1793,8 @@ import Scene from '../components/Scene.svelte';
       max-width: 100%;
     }
 
-    .project-card-image {
-      padding: 1.25rem 1.15rem 0.65rem 1.15rem;
-    }
-
     .project-card-caption {
-      padding: 0.75rem 1.15rem 1.25rem 1.15rem;
+      padding: 0.85rem 1.05rem 1.1rem 1.05rem;
     }
   }
 </style>
